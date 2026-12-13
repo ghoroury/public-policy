@@ -32,14 +32,15 @@
 <header>
   <p class="eyebrow">Fits, Just Right</p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective 21 November 2026 · Applies to Fits, Just Right on iPhone and Android · Developer: Ghoroury</p>
+  <p class="meta">Effective 13 December 2026 · Applies to Fits, Just Right on iPhone and Android · Developer: Ghoroury</p>
   <p>Fits, Just Right ("the game") is a puzzle game for iPhone and Android. This policy explains what information the game uses and why.</p>
   <div class="summary">
     <h2 style="margin-top:0">1. The short version</h2>
     <ul>
       <li>You don't need an account, and we don't ask for your name, email or other contact details.</li>
       <li>Your progress, coins and settings are stored on your device.</li>
-      <li>We don't run our own servers. With your consent where the law requires it, the game sends gameplay statistics to Google Analytics for Firebase, so we can see how the game is played and improve it (§4A). They're tied to a random ID for this install, never to your name or email.</li>
+      <li>To see where new players get stuck, the game sends a few anonymous counts to a small service we run (§4B). The counts carry no ID, so they can't be linked to you, your device or each other.</li>
+      <li>With your consent where the law requires it, the game sends gameplay statistics to Google Analytics for Firebase, so we can see how the game is played and improve it (§4A). They're tied to a random ID for this install, never to your name or email.</li>
       <li>The game shows ads through Google AdMob. Google may collect device information to show and measure ads, as described in §4. Where the law requires it, we ask for your consent first. On iPhone, ads are personalised only if you allow tracking.</li>
       <li>Purchases are handled by Apple or Google. We never see your payment details.</li>
     </ul>
@@ -60,6 +61,7 @@
 <p><strong>Reminders.</strong> If you turn them on, the game can remind you about your daily gift, your daily streak or a new season. The game schedules these reminders on your device itself, and nothing about them is sent to us. You can turn them off at any time in the game's Settings or in your device's settings.</p>
 <p><strong>Feedback.</strong> "Send feedback" in Settings opens your own email app with a message to us. It includes your app version, device model and current level, which you can see and delete before sending. We only receive what you choose to send.</p>
 <p>The game also keeps a simple record of in-game events on your device, for example "level completed" or "hint used". Events that happen before you've answered the consent step stay on your device. They're sent to Google Analytics for Firebase only once allowed (§4A), and deleted if not.</p>
+<p>The game also keeps a small file of anonymous play counts waiting to be sent (§4B), plus flags so that each "came back on day N" count is sent only once. In the EEA and Switzerland, this file is created only after you agree in the consent form.</p>
 <p>This information stays on your device until you delete the game. Your device's own backup may also include it:</p>
 <ul>
   <li>on iPhone, an iCloud or computer backup;</li>
@@ -118,6 +120,25 @@
 <p><strong>Remote settings:</strong> the game also fetches a few settings from Firebase Remote Config, for example how often ads show between levels. A small share of new players is randomly placed in a group that sees no forced ads, so we can measure their effect fairly.</p>
 <p>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> · Firebase privacy: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></p>
 
+<h2>4B. Anonymous play counts</h2>
+<p>To make the first minutes of the game better, the game counts a few things that every new player does, and sends the counts to a small service we run on Cloudflare.</p>
+<p><strong>What's sent:</strong></p>
+<ul>
+  <li>the first time the game opens, and each time it opens;</li>
+  <li>each tutorial step, and whether the tutorial was finished or skipped;</li>
+  <li>for levels 1–30: started, cleared or left, with time and moves in ranges;</li>
+  <li>hints used, including the free hint the game offers when you're stuck;</li>
+  <li>"came back on day 1" (or day 3, and so on), sent once per day number.</li>
+</ul>
+<p>Each count says only which event happened, the game version, the platform (iPhone or Android) and the week the game was installed. There's no install ID, advertising ID, account, name, email or anything you type. Your install date stays on your device; only the week is sent.</p>
+<p><strong>What we keep:</strong> totals per event, per day, per week and per version, with a broad region group (US, UK, EEA or other). Our service doesn't store IP addresses, and the counts can't be traced back to a player.</p>
+<p><strong>Your choice:</strong></p>
+<ul>
+  <li>In the EEA and Switzerland, nothing is counted, stored or sent unless you agree in the consent form. Withdrawing consent deletes any counts still waiting on your device.</li>
+  <li>Everywhere else, counting is on by default. You can turn it off at any time in Settings › Privacy › "Share anonymous play stats". The first tutorial screen says so.</li>
+</ul>
+<p><strong>Provider:</strong> our service runs on Cloudflare (<a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a>).</p>
+
 <h2>5. Children</h2>
 <p>The game is made for a general audience. It isn't directed at children under 13, and we don't knowingly collect personal information from children.</p>
 <ul>
@@ -129,6 +150,7 @@
 <p>Depending on where you live (for example under the GDPR, UK GDPR or US state laws such as the CCPA), you may have rights to access, delete or object to the processing of your personal information.</p>
 <ul>
   <li>We don't hold your name or contact details. The gameplay statistics in §4A are tied to a random install ID. To have them deleted, contact us with that ID, shown in Settings › Privacy, or use your consent choices to stop new ones being sent.</li>
+  <li>The anonymous play counts in §4B carry no ID, so they can't be linked to you or looked up. Turn them off in Settings › Privacy.</li>
   <li>To delete the game's data on your device, delete the game.</li>
   <li>For data held by Google for advertising, see Google's controls at <a href="https://myadcenter.google.com">https://myadcenter.google.com</a>.</li>
   <li>For any question or request, contact us at <a href="mailto:contact@ghoroury.com">contact@ghoroury.com</a>.</li>
@@ -136,7 +158,7 @@
 </ul>
 
 <h2>7. Security</h2>
-<p>Your game data is stored using your device's standard app storage. We don't transmit it to our own servers. Gameplay statistics (§4A) travel to Google over encrypted connections (HTTPS) and are stored in our Google Analytics and Google Cloud (BigQuery) projects, with access limited to us.</p>
+<p>Your game data is stored using your device's standard app storage. Only the anonymous play counts (§4B) go to our own service, over encrypted connections (HTTPS). Gameplay statistics (§4A) travel to Google over encrypted connections (HTTPS) and are stored in our Google Analytics and Google Cloud (BigQuery) projects, with access limited to us.</p>
 
 <h2>8. Changes</h2>
 <p>If this policy changes, we'll update the effective date above. Where the change is significant, we'll also note it in the game's update notes.</p>
